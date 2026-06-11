@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Notebook
+.ipynb_checkpoints/
+
+# Node.js (简历生成临时文件)
+node_modules/
+package.json
+package-lock.json
+
+# macOS
+.DS_Store
+__MACOSX/
+._*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# 数据仓库数据库（太大，不推送GitHub，用户自行运行ETL生成）
+warehouse.db
+
+# 原始数据（太大，请自行从天池下载）
+user_behavior_data/
+
+# 环境
+.env
+venv/
+.venv/
